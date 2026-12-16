@@ -5,6 +5,10 @@ The system simulates real banking operations such as managing clients, users, tr
 
 ---
 
+<img width="1915" height="1031" alt="image" src="https://github.com/user-attachments/assets/4c4a3700-da30-4214-bcc2-45d1677bf265" />
+
+---
+
 # 📌 Features
 
 ### 👥 Client Management
